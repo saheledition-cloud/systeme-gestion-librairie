@@ -1,0 +1,31 @@
+========================================
+   SYSTÈME DE GESTION DE LIBRAIRIE
+   Installation sur PC Local - Windows
+========================================
+
+ÉTAPES RAPIDES:
+1. Double-cliquez sur "install.bat"
+2. Suivez les instructions à l'écran
+3. Double-cliquez sur "start.bat" pour démarrer
+
+PRÉREQUIS (à installer avant):
+- Node.js 18+ (https://nodejs.org/)
+- PostgreSQL (https://www.postgresql.org/download/windows/)
+
+FICHIERS IMPORTANTS:
+- install.bat      : Installation automatique
+- start.bat        : Démarrage rapide (mode développement)
+- production.bat   : Démarrage production
+- config-exemple.env : Configuration à modifier
+- DEPLOIEMENT_LOCAL.md : Guide détaillé
+
+PREMIÈRE UTILISATION:
+1. Installez PostgreSQL et créez une base "librairie_db"
+2. Copiez "config-exemple.env" vers ".env"
+3. Modifiez .env avec vos informations de base de données
+4. Exécutez install.bat
+5. Exécutez start.bat
+
+L'application sera sur: http://localhost:5000
+
+Pour aide: consultez DEPLOIEMENT_LOCAL.md
